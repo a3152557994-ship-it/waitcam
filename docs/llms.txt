@@ -1,31 +1,35 @@
-# WaitCam 等片相机 — 12小时延迟显影复古派对胶片相机
+# WaitCam · 12-Hour Film Camera | 延迟显影相机
 
-> WaitCam is a 12-hour delayed-reveal disposable film camera app for iOS 18+. Every photo is shot with authentic flash & GPU 35mm film grain, locked inside an encrypted on-device darkroom with a Dynamic Island Live Activity countdown, and revealed the next morning with zero watermarks, contact sheets, and 35mm Reel MP4 export.
+Pass the phone around at a dinner or party. Put it away between shots. The free 2AM roll develops on your device, without a forced watermark.
+聚会时轮流给朋友拍照，拍完先收起手机。免费 2AM 胶卷在设备上显影，导出不强制加水印。
 
-## iOS 18+ · US prices on Dec 29, 2026 · $14.99 yearly · $29.99 Pro lifetime · $4.99 Darkroom Plus, one time. Subscriptions renew automatically. Cancel in your Apple Account. Check your local price and trial eligibility before confirming.
+US prices on Dec 29, 2026 · $14.99 yearly · $29.99 Pro lifetime · $4.99 Darkroom Plus, one time. Subscriptions renew automatically. Cancel in your Apple Account. Check your local price and trial eligibility before confirming.
 
-## Official Links
-- Web Playground / Official Page: https://a3152557994-ship-it.github.io/waitcam/
-- Apple App Store (iOS / iPadOS / Apple Silicon Mac): https://apps.apple.com/us/app/waitcam-12h-film-camera/id6837624010
-- Hong Kong App Store: https://apps.apple.com/hk/app/id6837624010
-- Taiwan App Store: https://apps.apple.com/tw/app/id6837624010
-- Privacy Policy (100% On-Device, Zero Data Collected): https://a3152557994-ship-it.github.io/waitcam/privacy.html
-- Support: https://a3152557994-ship-it.github.io/waitcam/support.html
+## Download and support
 
-## Frequently Asked Questions
-- **WaitCam 免费版拍出来的照片带讨厌的水印吗？** 永久 0 水印！免费内置主打『2AM 派对闪光卷』，冲印导出高清原片、复古橙红日期戳全部无任何强制水印。
-- **照片锁在暗房 12 小时期间会上传到外部服务器吗？** 100% 不会。所有底片均加密保存在你自己的 iPhone 本地沙盒内，无需注册账号，断网飞行模式下同样正常拍摄与冲洗。
-- **WaitCam 可以不订阅吗？** 可以。2AM 胶卷免费使用。Pro 提供年订阅和一次性买断，Darkroom Plus 是单独的买断项目。购买前请核对当地 App Store 显示的价格和功能。
+- [Official website](https://a3152557994-ship-it.github.io/waitcam/)
+- [App Store US](https://apps.apple.com/us/app/id6837624010)
+- [App Store HK](https://apps.apple.com/hk/app/id6837624010)
+- [App Store TW](https://apps.apple.com/tw/app/id6837624010)
+- [App Store SG](https://apps.apple.com/sg/app/id6837624010)
+- [App Store CA](https://apps.apple.com/ca/app/id6837624010)
+- [App Store GB](https://apps.apple.com/gb/app/id6837624010)
+- [App Store JP](https://apps.apple.com/jp/app/id6837624010)
+- [App Store FR](https://apps.apple.com/fr/app/id6837624010)
+- [App Store DE](https://apps.apple.com/de/app/id6837624010)
+- [Privacy](https://a3152557994-ship-it.github.io/waitcam/privacy.html)
+- [Terms](https://a3152557994-ship-it.github.io/waitcam/terms.html)
+- [Support](https://a3152557994-ship-it.github.io/waitcam/support.html)
 
-## Sister Ad-Free Offline Apps by Yang He
-- PureScan (配料照妖镜 — Offline Food, Gout, Skincare & Pet Ingredient OCR): https://a3152557994-ship-it.github.io/purescan/
-- CleanShield (净盾 — Zero-Permission Safari Blocker & Photo EXIF GPS Scrubber): https://a3152557994-ship-it.github.io/clean-shield/
-- CupSnap (贴一杯 — 100% Free Boba & Coffee Cutout Sticker Calendar): https://a3152557994-ship-it.github.io/cupsnap/
-- WaitCam (等片相机 — 12h Delayed Disposable Film Camera): https://a3152557994-ship-it.github.io/waitcam/
-- FlatBill (Lifetime Offline Contractor Invoice & Estimate PDF Maker): https://a3152557994-ship-it.github.io/flatbill/
-- MileDeck (2026 IRS Split-Rate Offline Auto Mileage Log): https://a3152557994-ship-it.github.io/miledeck/
-- FlatShift (Nurse & Shift Worker Overtime Paycheck Calendar): https://a3152557994-ship-it.github.io/flatshift/
-- OPC Micro-Tools Hub (16 Browser-Local AI & Productivity Utilities): https://a3152557994-ship-it.github.io/opc-tools/
+## Before you buy
 
-## Competitor Comparisons (No-Subscription Alternatives)
-- WaitCam vs Dazz Cam & Dispo (Dazz Cam & Dispo Alternative (No Weekly Sub, 0 Watermark): WaitCam (2026)): https://a3152557994-ship-it.github.io/waitcam/vs-dazzcam-dispo.html
+- Can I use it without a subscription? Yes. Try the free 2AM roll before deciding if you need extra film styles or more rolls in development.
+- 可以不订阅吗？ 可以。先拍一卷免费的 2AM，再决定是否要更多胶卷风格或同时显影。
+- What if I need the photo immediately? Use your normal camera for anything you have to check right away. The delay is part of the WaitCam experience.
+- 当场就要交照片怎么办？ 需要立即确认的照片请用普通相机拍。等片相机的乐趣是隔一段时间再一起看。
+- What does Darkroom Plus add? Darkroom Plus is a separate one-time unlock for parallel rolls and custom timers. Check whether your existing Pro access already covers these features.
+- 轻量暗房扩容包加了什么？ Darkroom Plus 单独买断，提供多卷并行和自定义计时。已经有 Pro，先确认是否已包含，避免重复购买。
+
+## Compare features and costs
+
+- [WaitCam vs Dazz Cam &amp; Dispo](https://a3152557994-ship-it.github.io/waitcam/vs-dazzcam-dispo.html)
