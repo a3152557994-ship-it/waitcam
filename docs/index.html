@@ -65,7 +65,10 @@
     .card p { font-size: 14px; color: var(--muted); }
     footer { margin-top: 36px; text-align: center; font-size: 13px; color: var(--muted); }
     footer a { color: #ff9d66; text-decoration: none; margin: 0 8px; font-weight: 600; }
-  </style>
+
+#openFeedback{font:inherit;color:inherit;background:none;border:0;padding:10px 0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#openFeedback:disabled{opacity:.65}#feedbackStatus:empty{display:none}
+</style>
 
   <!-- SEO-AEO-START -->
   <link rel="canonical" href="https://a3152557994-ship-it.github.io/waitcam/" />
@@ -300,7 +303,7 @@ header.topshop{margin-bottom:3px}
 <details><summary  data-zh="当场就要交照片怎么办？">What if I need the photo immediately?</summary><p  data-zh="需要立即确认的照片请用普通相机拍。等片相机的乐趣是隔一段时间再一起看。">Use your normal camera for anything you have to check right away. The delay is part of the WaitCam experience.</p></details>
 <details><summary  data-zh="轻量暗房扩容包加了什么？">What does Darkroom Plus add?</summary><p  data-zh="Darkroom Plus 单独买断，提供多卷并行和自定义计时。已经有 Pro，先确认是否已包含，避免重复购买。">Darkroom Plus is a separate one-time unlock for parallel rolls and custom timers. Check whether your existing Pro access already covers these features.</p></details>
 </section><section class="explain"><h2  data-zh="比较功能和费用">Compare features and costs</h2><div class="sister"><a href="./vs-dazzcam-dispo.html" data-zh="WaitCam vs Dazz Cam &amp;amp; Dispo">WaitCam vs Dazz Cam &amp;amp; Dispo</a></div></section></main><aside id="studio-portfolio" class="sister"><span  data-zh="同一工作室的应用">More from this studio</span> <a href="https://a3152557994-ship-it.github.io/purescan/" data-zh="配料照妖镜">PureScan</a><a href="https://a3152557994-ship-it.github.io/clean-shield/" data-zh="净盾">CleanShield</a><a href="https://a3152557994-ship-it.github.io/cupsnap/" data-zh="贴一杯">CupSnap</a></aside>
-<footer class="sister"><a href="./privacy.html" data-zh="隐私政策">Privacy</a><a href="./terms.html" data-zh="使用条款">Terms</a><a href="./support.html" data-zh="技术支持">Support</a><a href="https://a3152557994-ship-it.github.io/opc-tools/" data-zh="更多工具">More tools</a></footer>
+<footer class="sister"><a href="./privacy.html" data-zh="隐私政策">Privacy</a><a href="./terms.html" data-zh="使用条款">Terms</a><a href="./support.html" data-zh="技术支持">Support</a><a href="https://a3152557994-ship-it.github.io/opc-tools/" data-zh="更多工具">More tools</a><button id="openFeedback" type="button" data-zh="意见反馈" data-project="waitcam">Feedback (中文)</button><span id="feedbackStatus" role="status"></span></footer>
 </div>
 <script>
 'use strict';
@@ -336,6 +339,35 @@ $('now').onclick=()=>{const d=new Date();when.value=pad(d.getHours())+':'+pad(d.
 
 setLanguage(zh);
 </script>
-<script src="https://fixcat.a3152557994.workers.dev/widget.js" data-project="waitcam" defer></script>
+<script>
+(() => {
+ const trigger=$('openFeedback'),message=$('feedbackStatus');
+ let pending=false;
+ const release=()=>{pending=false;trigger.disabled=false;trigger.removeAttribute('aria-busy');message.textContent=''};
+ const failed=()=>{release();message.textContent=pick('Feedback did not load. Please try again.','反馈暂时未加载，请稍后重试。')};
+ const show=()=>{
+   release();
+   if(!window.FixCat?.open)return failed();
+   window.FixCat.open('submit');
+ };
+ trigger.addEventListener('click',()=>{
+   if (pending)return;
+   if (window.FixCat?.open)return show();
+   pending=true;
+   trigger.disabled=true;
+   trigger.setAttribute('aria-busy','true');
+   message.textContent=pick('Loading feedback…','正在打开反馈…');
+   const script=document.createElement('script');
+   script.dataset.project=trigger.dataset.project;
+   script.dataset.launcher='hidden';
+   script.src='https://fixcat.a3152557994.workers.dev/widget.js';
+   script.referrerPolicy='no-referrer';
+   const timer=setTimeout(()=>{script.onload=null;script.onerror=null;failed()},13000);
+   script.onerror=()=>{clearTimeout(timer);script.remove();failed()};
+   script.onload=()=>{clearTimeout(timer);show()};
+   document.body.appendChild(script);
+ });
+})();
+</script>
 </body>
 </html>
