@@ -2,17 +2,20 @@
 
 > WaitCam is a 12-hour delayed-reveal disposable film camera app for iOS 18+. Every photo is shot with authentic flash & GPU 35mm film grain, locked inside an encrypted on-device darkroom with a Dynamic Island Live Activity countdown, and revealed the next morning with zero watermarks, contact sheets, and 35mm Reel MP4 export.
 
+## iOS 18+ · US prices on Dec 29, 2026 · $14.99 yearly · $29.99 Pro lifetime · $4.99 Darkroom Plus, one time. Subscriptions renew automatically. Cancel in your Apple Account. Check your local price and trial eligibility before confirming.
+
 ## Official Links
 - Web Playground / Official Page: https://a3152557994-ship-it.github.io/waitcam/
 - Apple App Store (iOS / iPadOS / Apple Silicon Mac): https://apps.apple.com/us/app/waitcam-12h-film-camera/id6837624010
-- Hong Kong / Taiwan App Store: https://apps.apple.com/hk/app/id6837624010
+- Hong Kong App Store: https://apps.apple.com/hk/app/id6837624010
+- Taiwan App Store: https://apps.apple.com/tw/app/id6837624010
 - Privacy Policy (100% On-Device, Zero Data Collected): https://a3152557994-ship-it.github.io/waitcam/privacy.html
 - Support: https://a3152557994-ship-it.github.io/waitcam/support.html
 
 ## Frequently Asked Questions
 - **WaitCam 免费版拍出来的照片带讨厌的水印吗？** 永久 0 水印！免费内置主打『2AM 派对闪光卷』，冲印导出高清原片、复古橙红日期戳全部无任何强制水印。
 - **照片锁在暗房 12 小时期间会上传到外部服务器吗？** 100% 不会。所有底片均加密保存在你自己的 iPhone 本地沙盒内，无需注册账号，断网飞行模式下同样正常拍摄与冲洗。
-- **相比每周自动扣费 $4.99 的复古相机有什么区别？** WaitCam 拒绝周订阅陷阱，免费胶卷永久可用，并提供一杯咖啡钱的一次性终身买断选项（$9.99）及带第2天主动提醒的透明试用。
+- **WaitCam 可以不订阅吗？** 可以。2AM 胶卷免费使用。Pro 提供年订阅和一次性买断，Darkroom Plus 是单独的买断项目。购买前请核对当地 App Store 显示的价格和功能。
 
 ## Sister Ad-Free Offline Apps by Yang He
 - PureScan (配料照妖镜 — Offline Food, Gout, Skincare & Pet Ingredient OCR): https://a3152557994-ship-it.github.io/purescan/

@@ -102,10 +102,35 @@
         "name": "Yang He"
       },
       "offers": [
-        { "@type": "Offer", "name": "Free 2AM Party Flash Roll (Zero Watermarks)", "price": "0", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "WaitCam Darkroom Annual Pass (58% OFF)", "price": "4.99", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "WaitCam All-Film Lifetime Buyout", "price": "9.99", "priceCurrency": "USD" }
-      ]
+    {
+        "@type": "Offer",
+        "name": "WaitCam download",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://apps.apple.com/us/app/id6837624010"
+    },
+    {
+        "@type": "Offer",
+        "name": "WaitCam Pro Annual",
+        "price": "14.99",
+        "priceCurrency": "USD",
+        "eligibleRegion": "US"
+    },
+    {
+        "@type": "Offer",
+        "name": "WaitCam Pro Lifetime",
+        "price": "29.99",
+        "priceCurrency": "USD",
+        "eligibleRegion": "US"
+    },
+    {
+        "@type": "Offer",
+        "name": "WaitCam Darkroom Plus (one-time)",
+        "price": "4.99",
+        "priceCurrency": "USD",
+        "eligibleRegion": "US"
+    }
+]
     },
     {
       "@type": "FAQPage",
@@ -128,10 +153,10 @@
         },
         {
           "@type": "Question",
-          "name": "相比每周自动扣费 $4.99 的复古相机有什么区别？",
+          "name": "WaitCam 可以不订阅吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "WaitCam 拒绝周订阅陷阱，免费胶卷永久可用，并提供一杯咖啡钱的一次性终身买断选项（$9.99）及带第2天主动提醒的透明试用。"
+            "text": "可以。2AM 胶卷免费使用。Pro 提供年订阅和一次性买断，Darkroom Plus 是单独的买断项目。购买前请核对当地 App Store 显示的价格和功能。"
           }
         }
       ]
@@ -140,6 +165,18 @@
 }
   </script>
   <!-- SEO-AEO-END -->
+<style>
+ .regional{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0;font-size:14px}
+ .regional-btn{font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;padding:10px 8px;border-radius:8px;border:1px solid currentColor}
+ .regional-btn:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+ #purchase-note{margin:10px 0;line-height:1.62;font-size:14px;max-width:55ch;overflow-wrap:anywhere}
+ header,header>div,nav,.topbar,.nav-links,.nav-actions{flex-wrap:wrap}
+ .nav-actions .pill-btn{white-space:nowrap;line-height:1.48}
+ @media(max-width:560px){.nav-actions{gap:7px;width:100%;justify-content:flex-start}.nav-actions .pill-btn{font-size:12px;padding:8px 10px}.hero video{margin:auto}.regional{gap:7px}}
+ @media(max-width:480px){.nav-actions .pill-btn.primary{flex-basis:100%;text-align:center}}
+ video{max-width:100%}
+ @media(max-width:540px){.hero{padding:20px 16px}header{gap:12px}header>div{max-width:100%}h1{overflow-wrap:anywhere}.hero h1{font-size:clamp(25px,7vw,36px)}.cta-row a{white-space:normal}.hero-stats{flex-wrap:wrap}}
+ </style>
 </head>
 <body>
   <div class="wrap">
@@ -159,13 +196,10 @@
     </header>
 
     <section class="hero">
-      <span class="badge" id="heroBadge">🎞️ 全球 174 区 App Store 已上架 · 100% 本地暗房 · 永久 0 水印</span>
-      <h1 id="heroTitle">今晚只管尽兴举杯，明早统一冲洗开盲盒。</h1>
-      <p id="heroDesc">告别拍完一张低头修图半小时的社交内耗。WaitCam 还原千禧年一次性胶卷相机：强制真闪光灯与 35mm 颗粒色彩，按下快门立刻锁进手机本地加密暗房，灵动岛倒计时满 12 小时自动显影通知！</p>
-      <div class="cta-row">
-        <a class="btn-primary" href="https://apps.apple.com/us/app/waitcam-12h-film-camera/id6837624010" target="_blank" rel="noopener" id="ctaUS">📱 App Store 下载 (美区 US)</a>
-        <a class="btn-secondary" href="https://apps.apple.com/hk/app/waitcam-12h-film-camera/id6837624010" target="_blank" rel="noopener" id="ctaHK">🇭🇰 港区 / 台区 App Store 下载</a>
-      </div>
+      <span class="badge" id="heroBadge">WaitCam · 12h · iOS 18+</span>
+      <h1 id="heroTitle">今晚一起拍，12 小时后再看整卷。</h1>
+      <p id="heroDesc">聚会时拍下照片，先把手机收起来。胶卷在设备上等待 12 小时，时间到了再一起看。</p>
+      <nav class="regional" aria-label="App Store">App Store <a class="regional-btn" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/id6837624010">US</a><a class="regional-btn" target="_blank" rel="noopener" href="https://apps.apple.com/hk/app/id6837624010">香港 HK</a><a class="regional-btn" target="_blank" rel="noopener" href="https://apps.apple.com/tw/app/id6837624010">台灣 TW</a></nav>
 
       <div class="island-demo">
         <span style="font-size:13px;font-weight:700;">🏝️ <span id="islandLbl">灵动岛暗房实时显影倒计时预览：2AM 派对闪光卷 (24 张)</span></span>
@@ -174,9 +208,9 @@
 
       <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.1);">
         <video src="./demo-15s.mp4" controls playsinline preload="metadata" style="width:190px;border-radius:16px;border:1px solid rgba(255,157,102,0.38);box-shadow:0 12px 28px rgba(0,0,0,0.45);background:#0c0b0e;" aria-label="WaitCam 等片相机 15秒实机演示与胶片配乐"></video>
-        <div style="flex:1;min-width:230px;font-size:13.5px;color:#d5d7e0;">
-          <strong style="color:#ff9d66;display:block;margin-bottom:6px;">🎬 15 秒实机暗房冲印演示（开启声音试听原创复古胶片配乐）</strong>
-          <span>免费内置 2AM 派对强闪胶卷永久 0 水印；全胶卷年卡享 58% OFF（每天不到 $0.02/day，含 3 天免费试用，到期按年自动续订，可随时在 Apple ID 设置一键取消），亦支持 $9.99 一次性终身买断。</span>
+        <div style="flex:1;min-width:min(230px,100%);font-size:13.5px;color:#d5d7e0;">
+          <strong style="color:#ff9d66;display:block;margin-bottom:6px;">15 秒界面预览 · Interface preview</strong>
+          <p id="purchase-note">美区美元参考价（2026-12-29） · 年订阅 $14.99 · Pro 买断 $29.99 · Darkroom Plus 买断 $4.99。订阅会自动续订，可在 Apple 账户取消。各地区价格及试用资格以购买确认页为准。</p>
         </div>
       </div>
     </section>
@@ -195,8 +229,8 @@
         <p id="c3p">整卷显影后可一键保存高清原片到相册，或直接生成复古胶卷印相单海报（Contact Sheet）与卡点 35mm Reels/小红书短片。</p>
       </div>
       <div class="card">
-        <h3 id="c4t">💎 拒绝周订阅扣费套路</h3>
-        <p id="c4p">拒绝同类相机每周 $4.99 自动扣费陷阱！支持暗房轻量扩展包（$2.99 买断）、终身全胶卷买断（$9.99）或含第 2 天主动提醒的 3 天免费试用年卡。</p>
+        <h3 id="c4t">免费胶卷与付费选项</h3>
+        <p id="c4p">可以。2AM 胶卷免费使用。Pro 提供年订阅和一次性买断，Darkroom Plus 是单独的买断项目。购买前请核对当地 App Store 显示的价格和功能。</p>
       </div>
     </div>
 
@@ -206,7 +240,7 @@
     <h2 style="font-size:16px;font-weight:800;margin-bottom:8px;">常见问题 · FAQ</h2>
     <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">WaitCam 免费版拍出来的照片带讨厌的水印吗？</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">永久 0 水印！免费内置主打『2AM 派对闪光卷』，冲印导出高清原片、复古橙红日期戳全部无任何强制水印。</p></details>
     <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">照片锁在暗房 12 小时期间会上传到外部服务器吗？</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">100% 不会。所有底片均加密保存在你自己的 iPhone 本地沙盒内，无需注册账号，断网飞行模式下同样正常拍摄与冲洗。</p></details>
-    <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">相比每周自动扣费 $4.99 的复古相机有什么区别？</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">WaitCam 拒绝周订阅陷阱，免费胶卷永久可用，并提供一杯咖啡钱的一次性终身买断选项（$9.99）及带第2天主动提醒的透明试用。</p></details>
+    <details style="padding:10px 0;border-bottom:1px solid rgba(128,128,128,0.18);"><summary style="cursor:pointer;font-weight:700;font-size:14px;">WaitCam 可以不订阅吗？</summary><p style="margin-top:6px;font-size:13px;opacity:0.85;">可以。2AM 胶卷免费使用。Pro 提供年订阅和一次性买断，Darkroom Plus 是单独的买断项目。购买前请核对当地 App Store 显示的价格和功能。</p></details>
   </section>
 
   <section id="studio-portfolio" style="margin-top:28px;padding:18px 20px;border-radius:18px;border:1px solid rgba(128,128,128,0.22);background:rgba(128,128,128,0.06);text-align:left;">
@@ -259,18 +293,22 @@
       document.getElementById('countdownTimer').textContent = h + ':' + m + ':' + s;
     }, 1000);
 
-    let en = localStorage.getItem('waitcam_lang') === 'en';
-    document.getElementById('langBtn').addEventListener('click', () => {
-      en = !en;
-      try { localStorage.setItem('waitcam_lang', en ? 'en' : 'zh'); } catch (e) {}
-      document.getElementById('langBtn').textContent = en ? '中文' : 'English';
-      document.getElementById('heroBadge').textContent = en ? '🎞️ Live in 174 App Store Regions · 100% On-Device Darkroom · Zero Watermarks' : '🎞️ 全球 174 区 App Store 已上架 · 100% 本地暗房 · 永久 0 水印';
-      document.getElementById('heroTitle').textContent = en ? 'Shoot Tonight. Reveal Tomorrow Morning.' : '今晚只管尽兴举杯，明早统一冲洗开盲盒。';
-      document.getElementById('heroDesc').textContent = en ? 'Skip the mid-party photo editing. WaitCam locks every flash-lit 35mm frame inside an encrypted on-device darkroom with a 12-hour Dynamic Island countdown.' : '告别拍完一张低头修图半小时的社交内耗。WaitCam 还原千禧年一次性胶卷相机：强制真闪光灯与 35mm 颗粒色彩，按下快门立刻锁进手机本地加密暗房，灵动岛倒计时满 12 小时自动显影通知！';
-      document.getElementById('ctaUS').textContent = en ? '📱 Download on App Store (US)' : '📱 App Store 下载 (美区 US)';
-      document.getElementById('ctaHK').textContent = en ? '🇭🇰 App Store (HK / TW)' : '🇭🇰 港区 / 台区 App Store 下载';
-      document.getElementById('islandLbl').textContent = en ? 'Live Activity Darkroom Preview: 2AM Party Flash Roll (24 Frames)' : '灵动岛暗房实时显影倒计时预览：2AM 派对闪光卷 (24 张)';
+    let en = !(navigator.language||'en').toLowerCase().startsWith('zh');
+    try { const saved=localStorage.getItem('waitcam_lang'); if(saved==='zh'||saved==='en') en=saved==='en'; }catch(_){}
+    function localize(){
+      document.documentElement.lang=(en)?"en":"zh-CN";
+      document.getElementById("purchase-note").textContent = en ? "US prices on Dec 29, 2026 · $14.99 yearly · $29.99 Pro lifetime · $4.99 Darkroom Plus, one time. Subscriptions renew automatically. Cancel in your Apple Account. Check your local price and trial eligibility before confirming." : "美区美元参考价（2026-12-29） · 年订阅 $14.99 · Pro 买断 $29.99 · Darkroom Plus 买断 $4.99。订阅会自动续订，可在 Apple 账户取消。各地区价格及试用资格以购买确认页为准。";
+      document.getElementById("heroTitle").textContent = en ? "Shoot tonight. See the whole roll twelve hours later." : "今晚一起拍，12 小时后再看整卷。";
+      document.getElementById("heroDesc").textContent = en ? "Take photos, put the phone away and enjoy the party. Your roll develops on your device after twelve hours." : "聚会时拍下照片，先把手机收起来。胶卷在设备上等待 12 小时，时间到了再一起看。";
+      document.getElementById("langBtn").textContent = en ? "中文" : "English";
+      document.getElementById("c4t").textContent = en ? "Free roll and optional upgrades" : "免费胶卷与付费选项";
+      document.getElementById("c4p").textContent = en ? "The 2AM roll is free. Pick annual Pro or a lifetime purchase, with Darkroom Plus sold separately." : "可以。2AM 胶卷免费使用。Pro 提供年订阅和一次性买断，Darkroom Plus 是单独的买断项目。购买前请核对当地 App Store 显示的价格和功能。";
+      document.getElementById("islandLbl").textContent = en ? "Countdown preview · 2AM Party Flash" : "倒计时示例 · 2AM 派对闪光卷";
+    }
+    document.getElementById('langBtn').addEventListener('click',()=>{
+      en=!en;try{localStorage.setItem('waitcam_lang',en?'en':'zh')}catch(_){}localize();
     });
+    localize();
   </script>
   <script src="https://fixcat.a3152557994.workers.dev/widget.js" data-project="waitcam" defer></script>
 </body>
